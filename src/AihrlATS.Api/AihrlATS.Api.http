@@ -1,0 +1,6 @@
+@AihrlATS.Api_HostAddress = http://localhost:5117
+
+GET {{AihrlATS.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
